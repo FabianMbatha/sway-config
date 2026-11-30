@@ -1,0 +1,4 @@
+legcord-bin
+spotifast-bin
+visual-studio-code-bin
+whatsapp-electron-bin
